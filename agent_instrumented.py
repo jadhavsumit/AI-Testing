@@ -20,9 +20,6 @@ without ever touching this file again.
 import asyncio
 import os
 
-import nest_asyncio
-nest_asyncio.apply()
-
 from dotenv import load_dotenv
 from langchain_anthropic import ChatAnthropic
 from langchain_mcp_adapters.client import MultiServerMCPClient
